@@ -13,7 +13,7 @@
 | updated_at      	|  datetime 	| not null                  	|
 - index on `email, unique: true
 - index on `session_token, unique: true
-- `has_many:` reservations, reviews
+- `has_many:` reservations, reviews, restaurants
 ## `restaurant`
 |   column name   	| data type 	| validations                       	|
 |:---------------:	|:---------:	|-----------------------------------	|
@@ -23,21 +23,20 @@
 | phone_number    	|   string  	|                                   	|
 | street_address  	| string    	| not null                          	|
 | city            	|   string  	| not null, indexed                 	|
-| password_digest 	|   string  	| not null                          	|
-| session_token   	|   string  	| not null, indexed, unique         	|
 | description     	| text      	|                                   	|
 | capacity        	| integer   	| not null                          	|
 | cuisine         	| string    	| not null                          	|
 | tags            	| array     	|                                   	|
 | menu items      	| array     	|                                   	|
 | schedule        	| hash     	| not null                          	|
+| owner_id        	| integer     	| not null, indexed, foreign key       	|
 | created_at      	|  datetime 	| not null                          	|
 | updated_at      	| datetime  	| not null                          	|
 - index on `name, unique within the scope of city`
 - index on `email, unique: true
-- index on `session_token, unique: true
-- schedule is an array with 7 elements.  Each element is a subarray with 2 integers representing the opening and closing hours.
+- index on `owner_id`
 - `has_many:` reservations, reviews
+- `belongs_to:` user via `owner_id`
 ## `reservation`
 |  column name  	| data type 	| validations                                       	|
 |:-------------:	|:---------:	|---------------------------------------------------	|
