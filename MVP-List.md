@@ -4,7 +4,7 @@ letseat is a clone of OpenTable, which is a real-time online reservation applica
 ## 2. User Account Authentication (6/03/2021, 2-Days)
 - User can sign up, sign in, and sign out.
 - User can elect to "continue without signing in" to view the site without being logged in.
-- A User that is not logged in will have limited access to features (creating reservations, leaving ratings).
+- A User that is not logged in will have limited access to features (cannot create reservations or leave ratings).
 ## 3. Restaurants (6/07/2021, 2-Days)
 - Any guest or User can search for a restaurants based on tags, cuisines, menu items, and/or geographic area.
 - Selecting a restaurant will direct the guest to the restaurant's page which will include a brief description, photos, and reviews. 
