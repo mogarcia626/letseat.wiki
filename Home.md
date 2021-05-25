@@ -1,3 +1,3 @@
-# letseat Design Documents
+# let(s)eat Design Documents
 
 [MVP List](https://github.com/mogarcia626/letseat/wiki/mvp-list)
