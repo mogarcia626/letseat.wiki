@@ -16,10 +16,10 @@
 | column name      	| data type 	| validations                    	| index 	|
 |------------------	|:---------:	|--------------------------------	|:-----:	|
 | `id`             	|  integer  	| not null, primary key          	|       	|
-| `name`           	|  datetime 	| not null, unique within `city` 	|  yes  	|
-| `email`          	|  integer  	| not null, unique               	|       	|
+| `name`           	|   string 	| not null, unique within `city` 	|  yes  	|
+| `email`          	|   string  	| not null, unique               	|       	|
 | `phone_no`       	|   string  	| not null                       	|       	|
-| `street_address` 	|  integer  	| not null                       	|       	|
+| `street_address` 	|   string  	| not null                       	|       	|
 | `city`           	|   string  	| not null                       	|  yes  	|
 | `description`    	|    text   	|                                	|       	|
 | `capacity`       	|  integer  	| not null                       	|       	|
