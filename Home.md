@@ -1,5 +1,5 @@
 # Welcome to the Let(s)eat Wiki
-Let(s)eat is a clone of opentable
+Let(s)eat is a clone of opentable.com, which is a real-time online reservation application for dine-in restaurants.
 # # Let(s)eat Design Documents
 
 - [MVP List](https://github.com/mogarcia626/letseat/wiki/mvp-list)
