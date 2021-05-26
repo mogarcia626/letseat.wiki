@@ -85,8 +85,7 @@
                 tags: ['Vegan Friendly', 'Casual Dining', '$30 and under'],
                 menu: ['Pad Thai Noodles', 'Lao Sausages', 'Papaya Salad'],
                 owner_id: 581,
-                description: 'Champa Garden is a casual Laotian restaurant. The inside is  
-                comfortable and welcoming, with red string lights hanging above the front  
+                description: 'Champa Garden is a casual Laotian restaurant. The inside is comfortable and welcoming, with red string lights hanging above the front  
                 desk counter and a disco ball spinning in the back. There is plenty of art  
                 on the walls as well, giving guests something to look at while they wait for  
                 their meal to arrive. There are plenty of large and small tables alike to  
