@@ -58,7 +58,7 @@
                 capacity: 12,
                 cuisine: 'Fried Chicken',
                 tags: ['Vegan Friendly', 'Locally Owned & Operated'],
-                menu: ['Umami Salt', 'Garlic Miso', 'Japanese Curry Fried'],
+                menu: ['Umami Salt', 'Garlic Miso', 'Japanese Curry'],
                 owner_id: 442,
                 description: 'Punk rock influenced restaurant specializing in Japanese fried chicken  
                 and seasonal izakaya plates. Everything is freshly made in house, from  
