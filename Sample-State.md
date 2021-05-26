@@ -60,9 +60,9 @@
                 tags: ['Vegan Friendly', 'Locally Owned & Operated'],
                 menu: ['Umami Salt', 'Garlic Miso', 'Japanese Curry'],
                 owner_id: 442,
-                description: 'Punk rock influenced restaurant specializing in Japanese fried chicken  
-                and seasonal izakaya plates. Everything is freshly made in house, from  
-                marinades to sauces and seasonings.',
+                description: 'Punk rock influenced restaurant specializing in Japanese fried  
+                chicken and seasonal izakaya plates. Everything is freshly made in house,  
+                from marinades to sauces and seasonings.',
                 schedule: {
                     mon: [11, 21],
                     tue: [11, 21],
@@ -85,12 +85,12 @@
                 tags: ['Vegan Friendly', 'Casual Dining', '$30 and under'],
                 menu: ['Pad Thai Noodles', 'Lao Sausages', 'Papaya Salad'],
                 owner_id: 581,
-                description: 'Champa Garden is a casual Asian restaurant. The inside is comfortable and  
-                welcoming, with red string lights hanging above the front desk counter and  
-                a disco ball spinning in the back. There is plenty of art on the walls as  
-                well, giving guests something to look at while they wait for their meal to  
-                arrive. There are plenty of large and small tables alike to accommodate  
-                all sizes of parties.',
+                description: 'Champa Garden is a casual Laotian restaurant. The inside is  
+                comfortable and welcoming, with red string lights hanging above the front  
+                desk counter and a disco ball spinning in the back. There is plenty of art  
+                on the walls as well, giving guests something to look at while they wait for  
+                their meal to arrive. There are plenty of large and small tables alike to  
+                accommodate all sizes of parties.',
                 schedule: {
                     mon: [11, 15, 17, 20.5],
                     tue: [11, 15, 17, 20.5],
