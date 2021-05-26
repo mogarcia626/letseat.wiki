@@ -156,7 +156,7 @@
         }
         ui: {
             loading: true/false,
-            modal: true/false
+            modal: 'sign up'/'none'
         },
         errors: {
             login: ['Incorrect username/password combination'],
