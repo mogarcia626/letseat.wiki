@@ -1,0 +1,1 @@
+components will be organized as follows:
