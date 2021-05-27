@@ -1,0 +1,32 @@
+## HTML
+- `GET /StaticPagesController#root`
+## API Endpoints
+### `users`
+- `POST /api/users` - Sign Up Page
+
+### `session`
+- `POST /api/session` - Sign In Page
+- `DELETE /api/session` - Sign Out
+
+### `restaurants`
+- `GET /api/restaurants` - restaurants search results
+- `GET /api/restaurant/:id` - restaurant details
+- `POST /api/user/:id/restaurant` - User can add his restaurant to the website
+- `PATCH /api/user/:id/restaurant/:id` - User can edit details about his restaurant
+- `DELETE /api/user/:id/restaurant/:id` User can remove his restaurant from the website
+
+### `reservations`
+- `GET /api/reservation` - See all reservations
+- `GET /api/reservation/:id` - See existing reservation
+- `POST /api/reservation` - create a new reservation
+- `PATCH /api/reservation/:id` - update existing reservation
+- `DELETE /api/reservation/:id` - cancel reservation
+
+### `reviews`
+- `GET /api/restaurant/:id/reviews/` - See all reviews
+- `GET /api/review/:id` - See individual review
+- `POST /api/reservation/:id/review` - review a restaurant you recently visited
+- `PATCH /api/review/:id` - edit an existing review
+- `DELETE /api/review/:id` - delete an existing review
+
+
