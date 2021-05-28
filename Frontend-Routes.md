@@ -1,5 +1,5 @@
 Components will be organized as follows:
-### Nav Bar (Global Header)  
+### `Nav Bar`  
   - LocationFilter  
   - Signup  
     - SignupForm (Modal)
