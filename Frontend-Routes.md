@@ -31,7 +31,7 @@ Components will be organized as follows:
   - CityLinkIndex  
     -  CityLink  
 
-### `/restaurant/:name`
+### `/restaurant/:id`
 - BannerImageIndex  
   - Image  
 - Overview  
@@ -48,3 +48,20 @@ Components will be organized as follows:
   - ReservationConfirmation (Modal)  
   - ReservationError (Modal)
 - RestaurantInfo  
+### `/user/:id`  
+- UserReservationIndex  
+  -UserUpcomingReservationIndex  
+    - UserUpcomingReservationItem  
+      - EditReservationForm (Modal)
+  -UserPastReservationIndex  
+    - UserPastReservationItem  
+      - ReviewForm (Modal)
+### `/user/:id/restaurants`
+- RestaurantIndex  
+  - RestaurantItem  
+    - EditRestaurantForm  
+    - RestaurantReservationItem  
+
+
+
+
