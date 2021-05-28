@@ -1,18 +1,24 @@
 Components will be organized as follows:
-## Nav Bar  
-  - NavLinks  
-  - LocationFilter
+### Nav Bar (Global Header)  
+  - LocationFilter  
   - Signup  
     - SignupForm (Modal)
   - Signin  
-    - SigninForm (Modal)
+    - SigninForm (Modal)  
+  - UpcomingReservationsButton  
+    - UpcomingReservationsDropDown  
+  - WelcomeMessage  
   - Signout  
   - SearchLink  
-    - ReservationForm (Modal)
+    - ReservationForm (Modal)  
+      - ReservationConfirmation (Modal)  
+      - ReservationError (Modal)
 
-### / 
-- ReservationSearch  
- - ReservationForm
+### `/`
+- ReservationBanner  
+  - ReservationForm  
+    - ReservationConfirmation (Modal)  
+    - ReservationError (Modal)
 - RestaurantIndex  
   - RestaurantTonightIndex  
     - RestaurantTonight  
@@ -25,4 +31,20 @@ Components will be organized as follows:
   - CityLinkIndex  
     -  CityLink  
 
-### /restaurant/:id
+### `/restaurant/:name`
+- BannerImageIndex  
+  - Image  
+- Overview  
+  - ReviewSummary  
+- ImageIndex  
+  - Image  
+- MenuIndex  
+  - MenuItem
+- ReviewIndex  
+  - MainReviewSummary  
+  - ReviewSearchBar  
+  - ReviewItem  
+- VerticalReservationForm  
+  - ReservationConfirmation (Modal)  
+  - ReservationError (Modal)
+- RestaurantInfo  
