@@ -61,7 +61,7 @@ Components will be organized as follows:
   - RestaurantItem  
     - EditRestaurantForm  
     - RestaurantReservationItem  
-### `/user/:id/restaurant/new  
+### `/user/:id/restaurant/new`  
 - BannerImageIndex  
   - Image 
 - RestaurantForm
