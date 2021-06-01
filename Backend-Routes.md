@@ -4,7 +4,7 @@
 ### `users`
 - `POST /api/users` - Sign Up User
 - `GET /api/users/:id` - User show page
-- `PATCH /api/users/:id` - Edit User
+- `PATCH /api/users/:id` - Update User
 - `DELETE /api/users/:id` - Delete User
 
 ### `session`
