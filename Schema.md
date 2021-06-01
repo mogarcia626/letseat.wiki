@@ -49,8 +49,11 @@
 |----------------	|:---------:	|-----------------------	|:-----:	|
 | `id`             	|  integer  	| not null, primary key 	|       	|
 | `comment`        	|    text   	|                       	|       	|
-| `filter_tags`    	|   array   	|                       	|       	|
-| `star_ratings`   	|   array   	| not null              	|       	|
+| `filter_tags`    	|   string   	|                       	|       	|
+| `food_ratings`   	|  integer  	| not null              	|       	|
+| `service_ratings`   	|  integer  	| not null              	|       	|
+| `ambience_ratings`   	|  integer  	| not null              	|       	|
+| `value_ratings`   	|  integer  	| not null              	|       	|
 | `reservation_id` 	|  integer  	| not null, foreign key 	|  yes  	|
 | `created_at`     	|  datetime 	| not null              	|       	|
 | `updated_at`     	|  datetime 	| not null              	|       	|
