@@ -24,8 +24,7 @@
 | `description`    	|    text   	|                                	|       	|
 | `capacity`       	|  integer  	| not null                       	|       	|
 | `cuisine`        	|   string  	| not null                       	|  yes  	|
-| `tags`           	|   array   	|                                	|       	|
-| `menu`           	|   array   	|                                	|       	|
+| `tags`           	|   string   	|                                	|       	|
 | `monday_schedule`    	|   string  	| not null                       	|       	|
 | `tuesday_schedule`   	|   string  	| not null                       	|       	|
 | `wednesday_schedule` 	|   string  	| not null                       	|       	|
