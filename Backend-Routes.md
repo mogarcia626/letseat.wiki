@@ -2,10 +2,13 @@
 - `GET /StaticPagesController#root`
 ## API Endpoints
 ### `users`
-- `POST /api/users` - Sign Up Page
+- `POST /api/users` - Sign Up User
+- `GET /api/users/:id` - User show page
+- `PATCH /api/users/:id` - Edit User
+- `DELETE /api/users/:id` - Delete User
 
 ### `session`
-- `POST   /api/session` - Sign In Page
+- `POST   /api/session` - Sign In
 - `DELETE /api/session` - Sign Out
 
 ### `restaurants`
