@@ -17,13 +17,13 @@
 |------------------	|:---------:	|--------------------------------	|:-----:	|
 | `id`             	|  integer  	| not null, primary key          	|       	|
 | `name`           	|   string 	| not null, unique within `city` 	|  yes  	|
-| `email`          	|   string  	| not null, unique               	|       	|
+| `email`          	|   string  	| not null                       	|       	|
 | `phone_no`       	|   string  	| not null                       	|       	|
 | `street_address` 	|   string  	| not null                       	|       	|
 | `city`           	|   string  	| not null                       	|  yes  	|
 | `description`    	|    text   	|                                	|       	|
 | `capacity`       	|  integer  	| not null                       	|       	|
-| `cuisine`        	|   string  	| not null                       	|       	|
+| `cuisine`        	|   string  	| not null                       	|  yes  	|
 | `tags`           	|   array   	|                                	|       	|
 | `menu`           	|   array   	|                                	|       	|
 | `schedule`       	|    hash   	|                                	|       	|
@@ -39,7 +39,7 @@
 | `time`          	|  datetime 	| not null                                   	|       	|
 | `party_size`    	|  integer  	|                  not null                  	|       	|
 | `user_id`       	|  integer  	| not null, foreign key                      	|  yes  	|
-| `restuarant_id` 	|  integer  	| not null, foreign key, unique in `user_id` 	|  yes  	|
+| `restaurant_id` 	|  integer  	| not null, foreign key, unique in `user_id` 	|  yes  	|
 | `created_at`    	|  datetime 	| not null                                   	|       	|
 | `updated_at`    	|  datetime 	| not null                                   	|       	|
 - `belongs_to:` users, restaurants
@@ -51,8 +51,6 @@
 | `comment`        	|    text   	|                       	|       	|
 | `filter_tags`    	|   array   	|                       	|       	|
 | `star_ratings`   	|   array   	| not null              	|       	|
-| `user_id`        	|  integer  	| not null, foreign key 	|  yes  	|
-| `restuarant_id`  	|  integer  	| not null, foreign key 	|  yes  	|
 | `reservation_id` 	|  integer  	| not null, foreign key 	|  yes  	|
 | `created_at`     	|  datetime 	| not null              	|       	|
 | `updated_at`     	|  datetime 	| not null              	|       	|
