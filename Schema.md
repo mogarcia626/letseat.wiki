@@ -26,7 +26,13 @@
 | `cuisine`        	|   string  	| not null                       	|  yes  	|
 | `tags`           	|   array   	|                                	|       	|
 | `menu`           	|   array   	|                                	|       	|
-| `schedule`       	|    hash   	|                                	|       	|
+| `monday_schedule`    	|   string  	| not null                       	|       	|
+| `tuesday_schedule`   	|   string  	| not null                       	|       	|
+| `wednesday_schedule` 	|   string  	| not null                       	|       	|
+| `thursday_schedule`  	|   string  	| not null                       	|       	|
+| `friday_schedule`    	|   string  	| not null                       	|       	|
+| `saturday_schedule`  	|   string  	| not null                       	|       	|
+| `sunday_schedule`    	|   string  	| not null                       	|       	|
 | `owner_id`       	|  integer  	| not null, foreign key          	|  yes  	|
 | `created_at`     	|  datetime 	| not null                       	|       	|
 | `updated_at`     	|  datetime 	| not null                       	|       	|
